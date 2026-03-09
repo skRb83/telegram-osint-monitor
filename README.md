@@ -26,3 +26,13 @@ System runs 24/7 with no manual effort.
 
 ### Stack
 Make.com · RSS · Google Gemini API · Telegram Bot API
+
+### Workflow
+
+![Workflow](screenshots/workflow.png)
+
+### Bot Output
+
+![Bot preview](screenshots/bot-preview.png)
+
+![Full message](screenshots/bot-message.png)
