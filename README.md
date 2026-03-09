@@ -29,10 +29,10 @@ Make.com · RSS · Google Gemini API · Telegram Bot API
 
 ### Workflow
 
-![Workflow](screenshots/workflow.png)
+![Workflow](https://github.com/heysattelite/make.com-telegram-osint-monitor/blob/main/screenshots/workflow.jpg)
 
 ### Bot Output
 
-![Bot preview](screenshots/bot-preview.png)
+![Bot preview](https://github.com/heysattelite/make.com-telegram-osint-monitor/blob/main/screenshots/bot-preview.jpg)
 
-![Full message](screenshots/bot-message.png)
+![Full message](https://github.com/heysattelite/make.com-telegram-osint-monitor/blob/main/screenshots/bot-message.jpg)
